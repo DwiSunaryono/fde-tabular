@@ -1,5 +1,5 @@
-cff-version: 1.2.0
-message: "Please cite this software as shown below."
+cff-version: 1.2.1
+message: "If you use FDE, please cite the article in preferred-citation."
 title: "FDE: Fast-Deployment Ensemble for imbalanced tabular classification"
 abstract: >-
   FDE builds a heterogeneous ensemble around the best tuned single learner, routes datasets by their class ratio,
@@ -21,9 +21,9 @@ authors:
   - family-names: Kurniawan
     given-names: Muchamad
     affiliation: "Department of Informatics, Institut Teknologi Adhi Tama Surabaya, Surabaya, Indonesia"
-version: 1.2.0
+version: 1.2.1
 doi: "10.5281/zenodo.23997868"
-date-released: 2026-11-12
+date-released: 2026-12-02
 license: MIT
 repository-code: "https://github.com/DwiSunaryono/fde-tabular"
 url: "https://github.com/DwiSunaryono/fde-tabular"
@@ -33,3 +33,22 @@ keywords:
   - tabular classification
   - stacking
 type: software
+preferred-citation:
+  type: article
+  title: "FDE: Fast-Deployment Ensemble Framework for Imbalanced Tabular Classification"
+  authors:
+    - family-names: Sunaryono
+      given-names: Dwi
+    - family-names: Subakti
+      given-names: Misbakhul Munir Irfan
+    - family-names: Suciningtyas
+      given-names: Laras
+    - family-names: Sabilla
+      given-names: Irzal Ahmad
+    - family-names: Kurniawan
+      given-names: Muchamad
+  journal: "IEEE Access"
+  year: 2026
+  doi: "10.1109/ACCESS.2026.3759067"
+  url: "https://ieeexplore.ieee.org/document/11820670"
+  notes: "Early access"

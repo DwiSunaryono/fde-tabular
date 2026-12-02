@@ -4,6 +4,7 @@ FDE combines multiple machine learning models, addresses class imbalance, and ad
 
 This repository provides the implementation, documentation, and experimental resources for FDE.
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23997868.svg)](https://doi.org/10.5281/zenodo.23997868)
+[![Paper](https://img.shields.io/badge/IEEE%20Access-10.1109%2FACCESS.2026.3759067-blue)](https://doi.org/10.1109/ACCESS.2026.3759067)
 
 FDE builds a diverse ensemble around the best tuned single learner and keeps only as many members as its score requires.
 Imbalanced data receive the ensemble; balanced data receive it only when a cross-fitted acceptance rule supports a gain.
@@ -379,10 +380,27 @@ comparison table. See [`benchmark/README.md`](benchmark/README.md).
 
 ## Citation
 
-Please cite the accompanying article if you use FDE; the full reference will be added once it is published. The
-software itself is archived on Zenodo: version 1.2.0 has DOI
+If you use FDE, please cite the article:
+
+> D. Sunaryono, M. M. I. Subakti, L. Suciningtyas, I. A. Sabilla, and M. Kurniawan, "FDE: Fast-Deployment Ensemble
+> Framework for Imbalanced Tabular Classification," *IEEE Access*, 2026, early access.
+> doi: [10.1109/ACCESS.2026.3759067](https://doi.org/10.1109/ACCESS.2026.3759067).
+
+```bibtex
+@article{Sunaryono2026FDE,
+  author  = {Sunaryono, Dwi and Subakti, Misbakhul Munir Irfan and Suciningtyas, Laras and Sabilla, Irzal Ahmad and Kurniawan, Muchamad},
+  title   = {{FDE}: Fast-Deployment Ensemble Framework for Imbalanced Tabular Classification},
+  journal = {IEEE Access},
+  year    = {2026},
+  note    = {Early access},
+  doi     = {10.1109/ACCESS.2026.3759067},
+  url     = {https://ieeexplore.ieee.org/document/11820670}
+}
+```
+
+The software itself is archived on Zenodo: version 1.2.0 has DOI
 [10.5281/zenodo.24152088](https://doi.org/10.5281/zenodo.24152088); version 1.1.2, the configuration evaluated in the
-accompanying paper together with its benchmark artifacts, has DOI [10.5281/zenodo.24075335](https://doi.org/10.5281/zenodo.24075335) (version 1.1.1:
+article together with its benchmark artifacts, has DOI [10.5281/zenodo.24075335](https://doi.org/10.5281/zenodo.24075335) (version 1.1.1:
 [10.5281/zenodo.24066927](https://doi.org/10.5281/zenodo.24066927); version 1.1.0:
 [10.5281/zenodo.24054150](https://doi.org/10.5281/zenodo.24054150); version 1.0.0:
 [10.5281/zenodo.23997869](https://doi.org/10.5281/zenodo.23997869)), and

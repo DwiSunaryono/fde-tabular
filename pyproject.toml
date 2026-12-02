@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fde-tabular"
-version = "1.2.0"
+version = "1.2.1"
 description = "FDE: Fast-Deployment Ensemble for imbalanced tabular classification"
 readme = "README.md"
 license = "MIT"
@@ -40,6 +40,7 @@ dependencies = [
 Homepage = "https://github.com/DwiSunaryono/fde-tabular"
 Repository = "https://github.com/DwiSunaryono/fde-tabular"
 Issues = "https://github.com/DwiSunaryono/fde-tabular/issues"
+Paper = "https://doi.org/10.1109/ACCESS.2026.3759067"
 
 [project.optional-dependencies]
 test = ["pytest>=7"]

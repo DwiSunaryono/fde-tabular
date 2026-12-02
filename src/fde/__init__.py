@@ -1,5 +1,5 @@
 """FDE: Fast-Deployment Ensemble for imbalanced tabular classification."""
-__version__ = "1.2.0"
+__version__ = "1.2.1"
 __all__ = ["FDEClassifier", "speed_report", "cross_validate", "__version__"]
 
 

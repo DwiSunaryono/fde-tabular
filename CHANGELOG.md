@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1
+- README, `CITATION.cff` and the package metadata cite the published article (IEEE Access, early access,
+  doi:10.1109/ACCESS.2026.3759067). No code changes.
+
 ## 1.2.0
 - Outer cross-validation: `fde evaluate --cv K` (Python: `fde.cross_validate(X, y, cv=K)`) splits the rows into K
   stratified folds, fits FDE on the other folds with all its steps, and scores FDE and the best tuned learner on each
