@@ -398,8 +398,9 @@ If you use FDE, please cite the article:
 }
 ```
 
-The software itself is archived on Zenodo: version 1.2.0 has DOI
-[10.5281/zenodo.24152088](https://doi.org/10.5281/zenodo.24152088); version 1.1.2, the configuration evaluated in the
+The software itself is archived on Zenodo: version 1.2.1 has DOI
+[10.5281/zenodo.24753531](https://doi.org/10.5281/zenodo.24753531) (version 1.2.0:
+[10.5281/zenodo.24152088](https://doi.org/10.5281/zenodo.24152088)); version 1.1.2, the configuration evaluated in the
 article together with its benchmark artifacts, has DOI [10.5281/zenodo.24075335](https://doi.org/10.5281/zenodo.24075335) (version 1.1.1:
 [10.5281/zenodo.24066927](https://doi.org/10.5281/zenodo.24066927); version 1.1.0:
 [10.5281/zenodo.24054150](https://doi.org/10.5281/zenodo.24054150); version 1.0.0:
